@@ -1,4 +1,4 @@
 # spring-boot-angular2 wiki
 
 ## index
-* [front-end dev](/front-end-dev)
+* [front-end dev](front-end-dev)
