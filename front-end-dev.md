@@ -4,7 +4,7 @@
 
 1. full build (includes front-end)
     - `gradle clean build`
-1. individual
+1. individual (front-end)
     - `gradle npminstall` 
     - `gradle gulp_build`
 1. other
