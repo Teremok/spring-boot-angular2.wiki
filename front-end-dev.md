@@ -9,11 +9,13 @@
     - `gradle gulp_build`
 1. other
     - `gradle gulp_watch`
+        - runs `gulp_build` before hand
 
 
 ## dev
 
 * `$ gradle gulp_watch`
+    - runs `gulp_build` before hand
     - watch html, ts, sass files in `src/main/web` for changes
     - changes will be copied into `src/main/resources/static`
     - if you add new files to your work directory (`src/main/web/...`), while `gulp_watch` is running, you will have to restart `gulp_watch`
