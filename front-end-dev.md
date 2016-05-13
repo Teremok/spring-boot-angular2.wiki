@@ -24,7 +24,7 @@
 * unit tests with jasmine
     - the unit test directory is `src/main/web/jasmine/test`
     - to view test results, navaigate to `http://localhost:8080/jasmine/unit-tests.html`
-    - add new test specs to [src/main/web/jasmine.html](/borysn/spring-boot-angular2/blob/master/src/main/web/jasmine/unit-tests.html)
+    - add new test specs to [src/main/web/jasmine/unit-tests.html](/borysn/spring-boot-angular2/blob/master/src/main/web/jasmine/unit-tests.html)
         * use js extension, as the test specs are compiled to js.
         * ts spec files are compiled via a `$ gradle gulp_build`
 
