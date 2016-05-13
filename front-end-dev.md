@@ -17,7 +17,7 @@
 * `$ gradle gulp_watch`
     - runs `gulp_build` before hand
     - watch html, ts, sass files in `src/main/web` for changes
-    - changes will be copied into `src/main/resources/static`
+    - changes will be copied into `build/generated-web-resources/static`
     - if you add new files to your work directory (`src/main/web/...`), while `gulp_watch` is running, you will have to restart `gulp_watch`
 
 &nbsp;
