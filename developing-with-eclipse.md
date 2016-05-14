@@ -10,4 +10,4 @@
 
 ## gradle/gulp tasks
 * just use Gradle tasks view, and execute tasks
-* don't forget about the `gulp_watch`
+* don't forget about the `gulp_watch` task
