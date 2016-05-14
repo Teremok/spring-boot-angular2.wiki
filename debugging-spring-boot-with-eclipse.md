@@ -6,9 +6,9 @@ debugging your spring-boot application with eclipse
 
 we are going to do this in a few phases. 
 
-1. re-configure our `Spring Boot App` **run configuration** to allow remote debugging
-1. create a new `Remote Java Application` **debug configuration** to connect
-1. we will then proceed as normal! i.e. mark break points, navigate to `localhost:8080`, etc.
+- re-configure our `Spring Boot App` **run configuration** to allow remote debugging
+- create a new `Remote Java Application` **debug configuration** to connect
+- we will then proceed as normal! i.e. mark break points, navigate to `localhost:8080`, etc.
 
 ## setup
 
