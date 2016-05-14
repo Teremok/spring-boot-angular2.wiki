@@ -6,7 +6,7 @@
 
 ## run with boot dashboard
 * you will need to add `build/generated-web-resources` to build path libraries
-    * right click project -> preferences -> Java Build Path -> Libraries -> Add External Class Folder  
+    * right click project -> Properties -> Java Build Path -> Libraries -> Add External Class Folder  
 
 ## gradle/gulp tasks
 * just use Gradle tasks view, and execute tasks
