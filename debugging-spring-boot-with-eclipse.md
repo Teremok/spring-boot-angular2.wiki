@@ -1,4 +1,4 @@
-# debugging spring-boot eclipse
+# debugging spring-boot with eclipse
 
 debugging your spring-boot application with eclipse
 
