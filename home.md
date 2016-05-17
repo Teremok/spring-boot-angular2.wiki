@@ -4,7 +4,7 @@
 * dev
     - [front-end](front-end-dev)
     - [java](java-dev)
-* eclipse
+* ide
     - [developing with eclipse](developing-with-eclipse)
     - [debugging spring-boot with eclipse](debugging spring-boot with eclipse)
 * build
