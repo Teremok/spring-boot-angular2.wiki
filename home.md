@@ -4,6 +4,8 @@
 * dev
     - [front-end](front-end-dev)
     - [java](java-dev)
-* [build config](build-config)
-* [developing with eclipse](developing-with-eclipse)
-* [debugging spring-boot with eclipse](debugging spring-boot with eclipse)
+* eclipse
+    - [developing eclipse](developing-with-eclipse)
+    - [debugging spring-boot with eclipse](debugging spring-boot with eclipse)
+* build
+    - [config](build-config)
