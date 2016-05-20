@@ -12,7 +12,7 @@ we are going to do this in a few phases.
 
 ## setup
 
-- check out [developing with eclipse](developing-with-eclipse) and make sure you have the appropriate plugins
+- check out [developing with eclipse](developing-with-eclipse) and make sure eclipse is configured correctly
 - open spring perspective, and see boot dashboard
     * or open boot dashboard view
 
