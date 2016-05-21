@@ -7,5 +7,6 @@
 * ide
     - [developing with eclipse](developing-with-eclipse)
     - [debugging spring-boot with eclipse](debugging spring-boot with eclipse)
+    - [general recommendations](general-recommendations)
 * build
     - [config](build-config)
