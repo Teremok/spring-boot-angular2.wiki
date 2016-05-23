@@ -22,7 +22,7 @@ we are going to do this in a few phases.
 1. edit your `Spring Boot App` **run configuration**
     - enable debug output in the first tab
     - copy these arguments to `VM arguemnts` in the Arguments tab
-        * `-Xdebug -Xrunjdwp:server=y,transport=dt_socket,address=8000,suspend=y`
+        * `-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8000`
             - notice the server will now listen on port 8000 (debug), as well as 8080 (browser)
     - apply and save
     - now run the `Spring Boot App` in **normal mode** (not debug mode)
