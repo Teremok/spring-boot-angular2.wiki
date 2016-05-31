@@ -33,9 +33,9 @@
     - make your front-end build changes in the proper work directory `src/main/web`
 
 ### adding front-end dependencies 
-    1. update `src/main/package.json`
+    1. update `src/main/web/package.json`
         - add necessary dependencies
-    1. update `src/main/gulpfile.js`
+    1. update `src/main/web/gulpfile.js`
         - add entry to copy dependencies to static
-    1. update `src/main/index.html`
+    1. update `src/main/web/index.html`
         - add links to external css/js
