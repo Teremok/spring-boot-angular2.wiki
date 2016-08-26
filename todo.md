@@ -1,0 +1,12 @@
+# todo
+- [x] create new branch for old code (just'n'case anyone wants it)
+- [x] publish first release with old code
+- [x] push new changes!
+- [x] create changelog
+- [x] update readme
+- [ ] wiki updates
+    -  [ ]  add project structure page
+    -  [ ]  update dependencies page
+    -  [ ]  backend run vs frontend run
+    -  [ ]  backend dev vs frontend dev
+    -  [ ]  update config page
