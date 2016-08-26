@@ -1,12 +1,22 @@
 ```
 ./
+├── gradle                                                            -- gradle wrapper
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── build.gradle                                                      -- root gradle build file
+├── gradle.properties                                                 -- gradle build properties
+├── gradlew                                                           -- gradle wrapper
+├── gradlew.bat                                                       -- gradle wrapper (windows)
+├── settings.gradle                                                   -- gradle settings
+|
 ├── backend
-│   ├── build.gradle
+│   ├── build.gradle                                                  -- gradle server build
 │   └── src
 │       ├── main
 │       │   ├── java
 │       │   │   └── io
-│       │   │       └── abnd
+│       │   │       └── abnd                                          --- spring-boot (java) code
 │       │   │           ├── model
 │       │   │           │   └── Message.java
 │       │   │           ├── rest
@@ -18,15 +28,15 @@
 │       │   │           │       └── TestService.java
 │       │   │           └── SpringBootAngular2Application.java
 │       │   └── resources
-│       │       └── application.properties
+│       │       └── application.properties                             -- spring-boot properties
 │       └── test
 │           └── java
 │               └── io
 │                   └── abnd
 │                       └── SpringBootAngular2ApplicationTests.java
 ├── frontend
-│   ├── build.gradle
-│   ├── config
+│   ├── build.gradle                                                    -- gradle client build
+│   ├── config                                                          -- frontend config (webpack, karma, spec)
 │   │   ├── helpers.js
 │   │   ├── karma.conf.js
 │   │   ├── spec-bundle.js
@@ -34,13 +44,13 @@
 │   │   ├── webpack.dev.js
 │   │   ├── webpack.prod.js
 │   │   └── webpack.test.js
-│   ├── package.json
+│   ├── package.json                                                     -- frontend dependencies
 │   ├── src
 │   │   ├── app
 │   │   │   ├── app.component.ts
 │   │   │   ├── app.module.ts
 │   │   │   ├── app.routes.ts
-│   │   │   ├── app.spec.ts
+│   │   │   ├── app.spec.ts                                              -- sample test
 │   │   │   ├── bootstrap4
 │   │   │   │   ├── bootstrap4.component.html
 │   │   │   │   └── bootstrap4.component.ts
@@ -58,16 +68,7 @@
 │   │   ├── sass
 │   │   │   └── style.scss
 │   │   └── vendor.ts
-│   ├── tsconfig.json
+│   ├── tsconfig.json                           
 │   ├── tslint.json
 │   └── webpack.config.js
-├── gradle
-│   └── wrapper
-│       ├── gradle-wrapper.jar
-│       └── gradle-wrapper.properties
-├── build.gradle
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-└── settings.gradle
 ```
