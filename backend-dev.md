@@ -3,6 +3,6 @@
 ## builds
 
 1. full build
-    - `gradle build`
+    - `$ gradle clean build`
 1. continuous build (recompile java classes on save)
-    - `gradle build --continuous`
+    - `$ gradle clean build --continuous`
