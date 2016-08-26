@@ -24,8 +24,6 @@
 │               └── io
 │                   └── abnd
 │                       └── SpringBootAngular2ApplicationTests.java
-├── build.gradle
-├── CHANGELOG.md
 ├── frontend
 │   ├── build.gradle
 │   ├── config
@@ -67,10 +65,9 @@
 │   └── wrapper
 │       ├── gradle-wrapper.jar
 │       └── gradle-wrapper.properties
+├── build.gradle
 ├── gradle.properties
 ├── gradlew
 ├── gradlew.bat
-├── LICENSE
-├── README.md
 └── settings.gradle
 ```
