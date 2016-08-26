@@ -1,6 +1,7 @@
 # spring-boot-angular2 wiki
 
 ## index
+* [project structure](project-structure)
 * dev
     - [front-end](front-end-dev)
     - [java](java-dev)
@@ -10,5 +11,4 @@
     - [general recommendations](general-recommendations)
 * build
     - [config](build-config)
-* todo
-    - [todo](todo)
+* [todo](todo)
