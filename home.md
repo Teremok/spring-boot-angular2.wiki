@@ -3,8 +3,8 @@
 ## index
 * [project structure](project-structure)
 * dev
-    - [front-end](front-end-dev)
-    - [java](java-dev)
+    - [frontend](frontend-dev)
+    - [backend](backend-dev)
 * ide
     - [developing with eclipse](developing-with-eclipse)
     - [debugging spring-boot with eclipse](debugging spring-boot with eclipse)
