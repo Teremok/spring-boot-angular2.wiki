@@ -28,15 +28,15 @@
 │       │   │           │       └── TestService.java
 │       │   │           └── SpringBootAngular2Application.java
 │       │   └── resources
-│       │       └── application.properties                             -- spring-boot properties
+│       │       └── application.properties                            --- spring-boot properties
 │       └── test
 │           └── java
 │               └── io
 │                   └── abnd
 │                       └── SpringBootAngular2ApplicationTests.java
 ├── frontend
-│   ├── build.gradle                                                    -- gradle client build
-│   ├── config                                                          -- frontend config (webpack, karma, spec)
+│   ├── build.gradle                                                  --- gradle client build
+│   ├── config                                                        --- frontend config (webpack, karma, spec)
 │   │   ├── helpers.js
 │   │   ├── karma.conf.js
 │   │   ├── spec-bundle.js
@@ -44,13 +44,13 @@
 │   │   ├── webpack.dev.js
 │   │   ├── webpack.prod.js
 │   │   └── webpack.test.js
-│   ├── package.json                                                     -- frontend dependencies
+│   ├── package.json                                                   --- frontend dependencies
 │   ├── src
 │   │   ├── app
 │   │   │   ├── app.component.ts
 │   │   │   ├── app.module.ts
 │   │   │   ├── app.routes.ts
-│   │   │   ├── app.spec.ts                                              -- sample test
+│   │   │   ├── app.spec.ts                                            --- sample test
 │   │   │   ├── bootstrap4
 │   │   │   │   ├── bootstrap4.component.html
 │   │   │   │   └── bootstrap4.component.ts
@@ -64,10 +64,10 @@
 │   │   ├── custom-typings.d.ts
 │   │   ├── index.html
 │   │   ├── main.ts
-│   │   ├── polyfills.ts
+│   │   ├── polyfills.ts                                                --- require new polyfill dependencies here
 │   │   ├── sass
 │   │   │   └── style.scss
-│   │   └── vendor.ts
+│   │   └── vendor.ts                                                   --- require new vendor dependencies here
 │   ├── tsconfig.json                           
 │   ├── tslint.json
 │   └── webpack.config.js
