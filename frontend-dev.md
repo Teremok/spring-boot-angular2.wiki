@@ -5,7 +5,7 @@
 1. using gradle
     - `$ gradle clean build check`
 2. using npm
-    - `$ npm install && npm run build && npm run test`
+    - `$ npm install && npm run build && npm run test && npm run test`
 
 ## dev
 
