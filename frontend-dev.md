@@ -21,5 +21,5 @@
       - in some cases (like bootstrap-loader) in may be beneficial to instead add an entry point within `frontend/config/webpack.dev.js`
 
 ### adding frontend types
-  1. `$ npm i @types/jasmine`
+  1. `$ npm i @types/jasmine --save`
   2. update tsconfig.json
