@@ -12,7 +12,8 @@
     -  if you don't see the option, then don't worry!
 
 ## run with boot dashboard
-* you will need to add `build/generated-web-resources` to build path libraries
+* [single-server branch](https://github.com/borysn/spring-boot-angular2/tree/single-server)
+    * you will need to add `build/generated-web-resources` to build path libraries
     * right click project -> Properties -> Java Build Path -> Libraries -> Add External Class Folder  
 
 ## gradle/gulp tasks
